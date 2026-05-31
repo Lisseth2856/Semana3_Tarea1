@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* SECCIÓN PERFIL */
+.perfil {
+    background-color: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* IMAGEN */
+.perfil img {
+    width: 150px;
+    height: 150px;
+}
+
+/* LISTA */
+.perfil ul {
+    list-style: none;
+    padding: 0;
+}
+
+.perfil li {
+    background-color: #ffe4ec;
+    margin: 8px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* CALCULADORA */
+.calculadora {
+    background-color: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* INPUTS */
+.calculadora input {
+    width: 80%;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+/* BOTONES */
+.botones button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background-color: #ff69b4;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* EFECTO HOVER */
+.botones button:hover {
+    background-color: #ff1493;
+}
